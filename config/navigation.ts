@@ -70,17 +70,6 @@ export const SIDEBAR: NavSection[] = [
     items: [
       { label: 'Making a Donation', href: '/projectdonating' },
       { label: 'Recurring Donations', href: '/recurringdonation' },
-      { label: 'Donating with Metamask', href: '/donatingmetamask' },
-    ],
-  },
-  {
-    label: 'Causes',
-    icon: 'Sprout',
-    href: '/donation-agents',
-    items: [
-      { label: 'How it Works', href: '/donation-agents/how-it-works' },
-      { label: 'Creating a Cause', href: '/donation-agents/creating-a-cause' },
-      { label: 'For Project Owners', href: '/donation-agents/for-project-owners' },
     ],
   },
   {
@@ -88,7 +77,6 @@ export const SIDEBAR: NavSection[] = [
     icon: 'Plus',
     items: [
       { label: 'Fundraising Campaign Guide with Giveth', href: '/fundraisingguide' },
-      { label: 'Giveth Matching Pool', href: '/givethmatchingpool' },
       { label: 'The Givers PFP Collection', href: '/pfpcollection' },
       { label: 'Quadratic Funding', href: '/quadraticfunding' },
     ],
@@ -125,9 +113,6 @@ export const SIDEBAR: NavSection[] = [
       { label: 'GIVstream', href: '/givstream' },
       { label: 'GIVpower', href: '/givpower' },
       { label: 'Archived Staking Pools', href: '/what-is-giveth/the-giveconomy/archived-staking-pools' },
-      { label: 'GIVdrop', href: '/givdrop' },
-      { label: 'GIVgarden (Deprecated)', href: '/givgarden' },
-      { label: 'GIVfarm (Deprecated)', href: '/givfarm' },
     ],
   },
   {
@@ -135,7 +120,6 @@ export const SIDEBAR: NavSection[] = [
     icon: 'Wheat',
     items: [
       { label: 'About Regen Farms', href: '/regenfarms' },
-      { label: 'Regen Farm Contracts', href: '/regenfarmcontracts' },
     ],
   },
   {

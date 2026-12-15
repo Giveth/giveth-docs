@@ -2,7 +2,7 @@
 /*
  * Acceptance criterion 1: every URL Super served must still resolve.
  *
- * Checks all 45 slugs in scripts/slug_map.json against a running site.
+ * Checks all slugs in scripts/slug_map.json against a running site.
  *
  *   node scripts/check-routes.mjs [baseUrl]
  */

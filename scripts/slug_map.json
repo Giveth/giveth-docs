@@ -9,7 +9,11 @@
     "title. Entries where the two systems disagree on wording are listed",
     "explicitly; the rest match case-insensitively.",
     "",
-    "Source: super-salvage/super_nav.json (recovered from Super's RSC payload)."
+    "Source: super-salvage/super_nav.json (recovered from Super's RSC payload).",
+    "",
+    "December 2026: 10 retired v5 pages (MetaMask, Causes, Giveth Matching Pool,",
+    "GIVdrop, GIVgarden, GIVfarm, RegenFarm Contracts) were moved out of the docs and",
+    "removed here. Their old URLs redirect in vercel.json."
   ],
   "by_title": {
     "About Giveth": "/about-giveth",
@@ -28,9 +32,7 @@
     "Project Verification Processes and Guidelines": "/projectverification",
     "Making a Donation": "/projectdonating",
     "Recurring Donations": "/recurringdonation",
-    "Donating with Metamask": "/donatingmetamask",
     "Fundraising Campaign Guide with Giveth": "/fundraisingguide",
-    "Giveth Matching Pool": "/givethmatchingpool",
     "The Givers PFP Collection": "/pfpcollection",
     "Quadratic Funding": "/quadraticfunding",
     "MultiSig Wallets on Giveth": "/multisigs",
@@ -39,11 +41,6 @@
     "GIVstream": "/givstream",
     "GIVpower": "/givpower",
     "Archived Staking Pools": "/what-is-giveth/the-giveconomy/archived-staking-pools",
-    "GIVdrop": "/givdrop",
-    "GIVgarden (deprecated)": "/givgarden",
-    "GIVfarm (deprecated)": "/givfarm",
-    "RegenFarms": "/regenfarms",
-    "RegenFarm Contracts": "/regenfarmcontracts",
     "What is DeVouch": "/devouch/what-is-devouch",
     "Integrating DeVouch": "/devouch/integrating-devouch",
     "Troubleshooting": "/troubleshooting",
@@ -53,10 +50,7 @@
     "Donors & Project Guides": "/what-is-giveth/donors-project-guides",
     "The GIVeconomy": "/what-is-giveth/the-giveconomy",
     "DeVouch": "/devouch",
-    "Causes": "/donation-agents",
-    "How it Works": "/donation-agents/how-it-works",
-    "Creating a Cause": "/donation-agents/creating-a-cause",
-    "For Project Owners": "/donation-agents/for-project-owners"
+    "RegenFarms": "/regenfarms"
   },
   "_notion_only": [
     "Every page in the Notion tree now maps to a live Super URL.",
