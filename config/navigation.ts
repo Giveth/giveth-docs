@@ -93,6 +93,22 @@ export const SIDEBAR: NavSection[] = [
       { label: 'Quadratic Funding', href: '/quadraticfunding' },
     ],
   },
+  // Live round guide: a copy of the round's guide sits in the docs while the
+  // round runs, so the support chat can read it. Remove this section when the
+  // Winter QF Round ends (January 10, 2027).
+  {
+    label: 'Winter QF Round Guide',
+    icon: 'Plus',
+    items: [
+      { label: 'Overview', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide' },
+      { label: 'For Everyone', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-everyone' },
+      { label: 'For Sponsors', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-sponsors' },
+      { label: 'For Nominators', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-nominators' },
+      { label: 'For Projects', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects' },
+      { label: 'For Donors', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-donors' },
+      { label: 'FAQ', href: '/what-is-giveth/the-giveconomy/winter-qf-round-guide/faq' },
+    ],
+  },
   {
     label: 'Wallets Guide',
     icon: 'Wallet',
